@@ -1,13 +1,11 @@
-import CounterApp from './CounterApp';
+
+import ChayApp from './ChatApp';
+
 import React from "react";
-import { ScrollView } from "react-native";
-import Messenger from "./Messenger";
+import ChatApp from "./ChatApp"; 
 
 export default function App() {
-  return (
-    <ScrollView style={{ flex: 1 }}>
-      <Messenger/> />
-
-    </ScrollView>
-  );
+  return <ChatApp />
+ 
+ 
 }
